@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kasturi Reddy Charan </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.google.com/share?selection.family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(0, 0, 33);
+            color: white;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 80px;
+            background-color: rgb(18, 18, 62);
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 23px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+        }
+
+        nav ul li a:hover {
+            color: rgb(153, 153, 226);
+            font-size: 1.04rem;
+        }
+
+        main hr {
+            border: 0;
+            background: #9c97f1;
+            height: 1.2px;
+            margin: 60px 84px;
+        }
+
+        .left {
+            font-size: 1.5rem;
+        }
+
+        .firstSection {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 130px 0;
+        }
+
+        .firstSection>div {
+            width: 30%;
+        }
+
+        .leftSection .buttons {
+            padding: 50px 0;
+        }
+
+        .leftSection .btn {
+            padding: 12px;
+            background: #1e2167;
+            color: white;
+            border: 2px solid white;
+            border-radius: 6px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        .leftSection {
+            font-size: 3rem;
+        }
+
+        .rightSection img {
+            width: 80%;
+        }
+
+        .purple {
+            color: rgb(170, 107, 228);
+        }
+
+        .text-gray {
+            color: gray;
+        }
+
+        #element {
+            color: rgb(170, 107, 228);
+        }
+
+        .secondSection {
+            max-width: 80vw;
+            margin: auto;
+            height: 80vh;
+        }
+
+        .aboutSection {
+            max-width: 80vw;
+            margin: auto;
+            padding: 60px 0;
+            text-align: center;
+            background: linear-gradient(145deg, rgba(20, 20, 68, 0.9), rgba(0, 0, 33, 0.9));
+            border-radius: 12px;
+        }
+
+        .aboutSection h2 {
+            font-size: 3rem;
+            color: rgb(170, 107, 228);
+            margin-bottom: 20px;
+        }
+
+        .aboutSection p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            color: #ccc;
+            margin-top: 20px;
+            text-align: justify;
+        }
+
+        .aboutSection .about-me-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+
+        .aboutSection .about-me-text {
+            width: 50%;
+            margin-left: 10%;
+        }
+
+        .aboutSection .about-me-image img {
+            border-radius: 12px;
+            width: 40%;
+            height: auto;
+        }
+
+        .skillsSection {
+            max-width: 80vw;
+            margin: auto;
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .skillsSection h2 {
+            font-size: 2.5rem;
+            color: rgb(170, 107, 228);
+        }
+
+        .skillsSection ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .skillsSection li {
+            background: #1e2167;
+            padding: 15px 25px;
+            margin: 10px;
+            border-radius: 6px;
+            font-size: 1.2rem;
+            color: white;
+            border: 2px solid rgb(170, 107, 228);
+            transition: all 0.3s ease;
+        }
+
+        .skillsSection li:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .projectsSection {
+            max-width: 80vw;
+            margin: auto;
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .projectsSection h2 {
+            font-size: 2.5rem;
+            color: rgb(170, 107, 228);
+        }
+
+        .projectsSection .project {
+            background: #1e2167;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 12px;
+            border: 2px solid rgb(170, 107, 228);
+            transition: all 0.3s ease;
+        }
+
+        .projectsSection .project:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .projectsSection .project h3 {
+            font-size: 1.5rem;
+            color: white;
+        }
+
+        .projectsSection .project p {
+            font-size: 1rem;
+            color: #ccc;
+        }
+
+        .contactSection {
+            max-width: 80vw;
+            margin: auto;
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .contactSection h2 {
+            font-size: 2.5rem;
+            color: rgb(170, 107, 228);
+        }
+
+        .contactSection p {
+            font-size: 1.2rem;
+            color: #ccc;
+            margin-top: 20px;
+        }
+
+        .contactSection form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        .contactSection input,
+        .contactSection textarea {
+            width: 60%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            background: #1e2167;
+            color: white;
+        }
+
+        .contactSection button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            background: rgb(170, 107, 228);
+            color: white;
+            font-size: 1.2rem;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        footer {
+            background-color: #0e0e1a;
+        }
+
+        .footer {
+            display: flex;
+            margin: 23px 122px;
+            justify-content: space-evenly;
+        }
+
+        .footer ul {
+            list-style: none;
+        }
+
+        .footer>div {
+            width: 223px;
+        }
+
+        footer .footer-rights {
+            text-align: center;
+            color: gray;
+            padding: 12px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Charan's Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="#firstSection">Home</a></li>
+                    <li><a href="#aboutSection">About</a></li>
+                    <li><a href="#skillsSection">Skills</a></li>
+                    <li><a href="#projectsSection">Projects</a></li>
+                    <li><a href="#contactSection">Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="firstSection" class="firstSection">
+            <div class="leftSection">
+                Hi, My name is <span class="purple">kasturi Reddy Charan</span>
+                <div>and I am a passionate</div>
+                <span id="element"></span>
+            </div>
+            <div class="rightSection">
+                <img src="bg.png" alt="">
+            </div>
+        </section>
+        <hr>
+        <section id="aboutSection" class="aboutSection">
+            <h2>About Me</h2>
+            <div class="about-me-content">
+                <div class="about-me-text">
+                    <p>
+                        Hello! I'm Kasturi Reddy Charan, a data analyst passionate about transforming raw data into meaningful insights and actionable strategies. With a strong foundation in statistics, data visualization, and analytical tools like Excel, SQL, Python, and Power BI, I enjoy uncovering patterns and trends that drive informed decision-making. I’m constantly exploring new techniques in machine learning and predictive analytics to enhance my problem-solving approach. In my free time, I love exploring datasets, reading about emerging technologies, and understanding how data shapes the world around us. I’m excited to share my analytical journey and impactful projects through this portfolio.
+ Let's connect and create something amazing
+                        together!
+                    </p>
+                
+        </section>
+        <hr>
+        <section id="skillsSection" class="skillsSection">
+            <h2>Skills</h2>
+            <ul>
+                <li>Java</li>
+                <li>Python</li>
+                <li>SQL</li>
+                <li>C</li>
+            </ul>
+        </section>
+        <hr>
+        <section id="projectsSection" class="projectsSection">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3> VISIONGUARD: ML-DRIVEN MASK DETECTION FOR PUBLIC SAFETY </h3>
+                <p>The outbreak of the COVID-19 pandemic ushered in a new era of global health
+ challenges, significantly altering the fabric of daily life and social interactions. With
+ millions affected worldwide, one of the most effective and universally
+ recommended preventive measures has been the use of face masks. Face
+ masks have proven to be essential in mitigating the airborne transmission of the
+ virus, especially in enclosed or crowded spaces. However, while the importance
+ of mask-wearing is widely recognized[4], ensuring consistent compliance,
+ especially in public areas such as airports, hospitals, schools, and shopping
+ centers, presents an enormous challenge. Relying on manual surveillance to
+ enforce mask-wearing not only consumes significant human resources but also
+ introduces inconsistencies and potential errors due to human limitations such as
+ fatigue and distraction.</p>
+            </div>
+            <div class="project">
+                <h3> Monitoring Paddy Crop Health Using AI </h3>
+                <p> Developed a machine learning model to detect and classify rice leaf diseases from input images. Implemented image segmentation and feature extraction for accurate diagnosis. Aimed to enhance agricultural health and crop yield through automated disease prediction.
+Technologies Used: labeled dataset, trained model, Flask, Convolutional neural network.</p>
+            </div>
+<div class="project">
+                <h3>  Assistive Technology for Visually Impaired Individuals </h3>
+                <p>  Assistive Technology for Visually Impaired Individuals Built a tool that uses voice commands for object detection and text-to-image conversion. Identifies objects, estimates their distance, and suggests optimal navigation paths. Technologies Used: YOLO, Visual studio code, python.</p>
+            </div>
+        </section>
+        <hr>
+        <section id="contactSection" class="contactSection">
+            <h2>Contact Me</h2>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer">
+            <div>
+                <h3>Contact Information</h3>
+                <ul>
+                    <li>Email: charanchowdary345@gmail.com</li>
+                    <li>Phone: +91 7330717782</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Follow Me</h3>
+                <ul>
+                    <li><a href="http://linkedin.com/in/kasturi-reddy-charan-163730385">LinkedIn</a></li>
+                    <li><a href="http://github.com/Charan8696">GitHub</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Location</h3>
+                <ul>
+                    <li>Bangalore, Karnataka</li>
+                    <li>India</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-rights">
+            &copy; 2025 Kasturi Reddy Charan . All rights reserved.
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        // Smooth scrolling to sections
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                const sectionId = this.getAttribute('href').substring(1);
+                const section = document.getElementById(sectionId);
+
+                if (section) {
+                    section.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Typed.js initialization
+        var typed = new Typed('#element', {
+            strings: ['Data Analyst', 'Data Visualization Specialist', 'Business Analyst', 'Data Engineer'],
+            typeSpeed: 50,
+        });
+    </script>
+</body>
+
+</html>
